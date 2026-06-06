@@ -1,7 +1,9 @@
 # whoami
 
 Park HyeokGyu, Lucas Kang
+
 Freelance Tech Sales Consultant
+
 AI · Cybersecurity · Japan Market · B2B Sales · Tech Sales
 
 ---
