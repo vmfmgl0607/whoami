@@ -22,7 +22,9 @@ Connecting AI & Security solutions to the Japan market.
 Connect
 
 LinkedIn     : linkedin.com/in/yourname
-Email        : hello@youremail.com
+
+Email        : vmfmgl@gmail.com
+
 X (日本語)   : @yourhandle
 
 ---
